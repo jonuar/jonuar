@@ -3,7 +3,7 @@
   # Salutations 👋
   
   <div align="left">
-I'm an <strong>AI engineer</strong> focused on <strong>AI architecture</strong>. I design and build <strong>LLM systems</strong> and <strong>AI agents</strong> that run in production: event-driven pipelines on <strong>AWS</strong>, agentic engineering, evals and cost tracking. I come from a full stack background in APIs, databases and modern frontends. My natural habitat includes <strong>caffeine</strong> and the occasional <strong>debugging</strong> session that turns into an existential crisis.
+I'm an <strong>AI engineer</strong> focused on <strong>AI architecture</strong>. I design and build <strong>LLM systems</strong> and <strong>AI agents</strong> that run in production: event-driven pipelines on <strong>AWS</strong>, agentic engineering, evals and cost tracking. I come from a full stack background in APIs, databases and modern frontends. My natural habitat includes <strong>caffeine</strong> and the occasional <strong>argument with machines</strong>.
   </div>
   
 &nbsp;
