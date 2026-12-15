@@ -3,7 +3,7 @@
   # Salutations 👋
   
   <div align="left">
-I am a developer interested in all things <strong>web</strong> and also deeply curious about the world of <strong>AI</strong>. If it's coded, I'm probably exploring it. My natural habitat includes <strong>caffeine</strong> and the occasional <strong>debugging</strong> session that turns into an existential crisis.
+I'm an <strong>AI engineer</strong> focused on <strong>AI architecture</strong>. I design and build <strong>LLM systems</strong> and <strong>AI agents</strong> that run in production: event-driven pipelines on <strong>AWS</strong>, agentic engineering, evals and cost tracking. I come from a full stack background in APIs, databases and modern frontends. My natural habitat includes <strong>caffeine</strong> and the occasional <strong>debugging</strong> session that turns into an existential crisis.
   </div>
   
 &nbsp;
@@ -21,66 +21,63 @@ I am a developer interested in all things <strong>web</strong> and also deeply c
 
 ---
 
-### 🛠️ I can build with:
+### 🛠️ Stack
 
-<table align="center"> 
-  <tr> 
-    <th>Frontend</th>
-    <th>Backend</th> 
-    <th>Tools/Techs</th> 
-  </tr> 
-  <tr> 
+<table align="center">
+  <tr>
+    <th>AI / LLM</th>
+    <th>Backend & Cloud</th>
+    <th>Frontend & Others</th>
+  </tr>
+  <tr>
     <td align="center">
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=sass,tailwind,bootstrap,next,vue&perline=2" />
-      </a>
-    </td> 
-    <td align="center">
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=flask,django,fastapi,nginx,docker,express,apache&perline=3" />
-      </a> <br/>
-      <!-- <img src="https://img.shields.io/badge/Apache-000?style=flat&logo=apache&logoColor=009639" /><br/> -->
+      <img src="https://img.shields.io/badge/LLM%20APIs-000?style=flat" /><br/>
+      <img src="https://img.shields.io/badge/AI%20Agents-000?style=flat" /><br/>
+      <img src="https://img.shields.io/badge/RAG-000?style=flat" /><br/>
+      <img src="https://img.shields.io/badge/LangChain-000?style=flat&logo=langchain&logoColor=white" /><br/>
+      <img src="https://img.shields.io/badge/LangGraph-000?style=flat" /><br/>
+      <img src="https://img.shields.io/badge/ChromaDB-000?style=flat" /><br/>
+      <img src="https://img.shields.io/badge/Evals-000?style=flat" /><br/>
+      <img src="https://img.shields.io/badge/LLMOps-000?style=flat" />
     </td>
     <td align="center">
-       <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=javascript,typescript,python,php,java,figma,wordpress,linux,mysql,mongodb,git,postgres&perline=4" />
-      </a> <br/>
-      <!--
-      <img src="https://img.shields.io/badge/JavaScript-000?style=flat&logo=javascript&logoColor=F7DF1E" /><br/>
-      <img src="https://img.shields.io/badge/TypeScript-000?style=flat&logo=typescript&logoColor=3178C6" /><br/>
-      <img src="https://img.shields.io/badge/Python-000?style=flat&logo=python&logoColor=3776AB" /><br/>
-      <img src="https://img.shields.io/badge/Java-000?style=flat&logo=java&logoColor=3776AB" /><br/>
-      <img src="https://img.shields.io/badge/Figma-000?style=flat&logo=figma&logoColor=F24E1E" /><br/> 
-      <img src="https://img.shields.io/badge/WordPress-000?style=flat&logo=wordpress&logoColor=21759B" /><br/> 
-      <img src="https://img.shields.io/badge/Linux-000?style=flat&logo=linux&logoColor=FCC624" /> <br/>
-      <img src="https://img.shields.io/badge/MySQL-000?style=flat&logo=mysql&logoColor=FCC624" /> <br/>
-      <img src="https://img.shields.io/badge/MongoDB-000?style=flat&logo=mongodb&logoColor=FCC624" /> <br/>
-      <img src="https://img.shields.io/badge/Git-000?style=flat&logo=git&logoColor=FCC624" /> <br/>
-      <img src="https://img.shields.io/badge/PostgreSQL-000?style=flat&logo=postgresql&logoColor=4169E1" /> 
-      -->
-    </td> 
-  </tr> 
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=python,fastapi,flask,django,express,java,aws,docker,nginx,apache,postgres,mysql,mongodb,linux,git&perline=5" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=javascript,typescript,vue,react,next,tailwind,sass,bootstrap,figma,php,wordpress&perline=4" />
+      </a>
+    </td>
+  </tr>
 </table>
 
 ---
 
-### 🚀 Featured Projects
+### 🚀 Featured AI Projects
 
--  [**ContentAgentOS**](https://github.com/jonuar/ContentAgentOS): AI pipeline orchestrating agents to generate production‑grade technical content.
--  [**DocuRAG**](https://github.com/jonuar/DocuRAG): A RAG-powered app that turns technical documentation into a conversational experience.
+-  [**ContentAgentOS**](https://github.com/jonuar/ContentAgentOS): Multi-agent content pipeline (planner, researcher, writer, editor, publisher) built with LangGraph, with human-in-the-loop validation.
+-  [**DocuRAG**](https://github.com/jonuar/DocuRAG): Local-first RAG assistant that answers technical questions using official documentation as its only source.
+-  [**HRDocRAG**](https://github.com/jonuar/HRDocRAG): RAG Q&A system for HR document libraries, with source citations and metadata filters.
+-  [**LexRAG**](https://github.com/jonuar/lexRAG): Semantic search and Q&A over legal and trademark documents (work in progress).
+-  [**ML_Necropsy**](https://github.com/jonuar/ML_Necropsy): Automated post-mortems for ML models in production: drift detection, root-cause diagnosis and retraining.
 -  [**Discord-RPG-bot**](https://github.com/jonuar/Discord-RPG-bot): A Discord bot powered by AI that turns the server into a role‑play game.
+
+<details>
+<summary>More projects</summary>
+
 -  [**Appointly**](https://github.com/jonuar/Appointly): A lightweight appointment booking app.
 -  [**DonaCrypto**](https://donacrypto.onrender.com/): P2P donation platform for creators with cryptocurrency wallets.
 -  [**MapApp**](https://github.com/jonuar/MapApp): An interactive map application that allows users to place pins, leave descriptions, and rate locations.
 -  [**One More Community Platform**](https://github.com/jonuar/Community-platform): Web application that manages users, authentication, and admin dashboards for a community.
 
+</details>
+
 ---
 
 ### ⚒️ Working on
-- [**LexRAG**](https://github.com/jonuar/lexRAG): LexRAG is a production-ready RAG pipeline designed for legal and intellectual property documents.
-- [**HRDocRAG**](https://github.com/jonuar/HRDocRAG): HRDocRAG is a AI-powered Q&A system for HR document libraries.
 - [**Neurumi**](https://github.com/jonuar/Neurumi): Tamagotchi-style artificial life sim with a neural network.
-- [**ML_Necropsy**](https://github.com/jonuar/ML_Necropsy): Automated post-mortem analysis for ML models in production.
 
 
 <!--
